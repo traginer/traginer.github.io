@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mostro Traginer</title>
+  <meta name="description" content="Traginer és un node Mostro: compra i venda de bitcoin entre persones, sense custòdia i sense KYC.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="traginer.png">
+  <link rel="stylesheet" href="estil.css">
+</head>
+<body>
+<header class="banner">
+  <nav><a href="es.html" lang="es">Español</a> <a href="en.html" lang="en">English</a></nav>
+  <div class="titol">
+    <img src="traginer.png" alt="">
+    <div>
+      <h1>Mostro Traginer</h1>
+      <p>El traginer porta els teus sats del venedor al comprador.</p>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="botons">
+    <a class="principal" href="https://app.mostro.network/">Obrir l'app web</a>
+    <a href="https://zapstore.dev/apps/foundation.mostro.app">Descarregar l'app</a>
+    <a href="https://t.me/Traginer_LN">Telegram</a>
+  </div>
+
+  <p>
+    Traginer és un node de <a href="https://mostro.network">Mostro</a>, una plataforma per comprar i vendre bitcoin
+    entre persones a sobre de Lightning i Nostr. El node no es queda mai els teus diners: els sats del venedor
+    queden retinguts a la xarxa Lightning fins que ell mateix confirma que ha cobrat, i aleshores arriben al
+    comprador. No cal compte ni cap document d'identitat.
+  </p>
+
+  <h2>Com fer-lo servir</h2>
+  <ol>
+    <li>Instal·la l'app de Mostro des de <a href="https://zapstore.dev/apps/foundation.mostro.app">Zapstore</a>
+      o des de la <a href="https://github.com/MostroP2P/app/releases/latest">pàgina de versions</a> (Android,
+      iOS, Windows i Linux), o fes servir l'<a href="https://app.mostro.network/">app web</a>.</li>
+    <li>Ves a <strong>Configuració → Xarxa → Node Mostro → Afegir el teu propi node</strong> i enganxa-hi aquesta
+      clau pública:</li>
+  </ol>
+  <code class="clau">npub1qqqwkdvzzwywt5zfdk4f54ddrtxgd0vcsy692knuzxs9s4wy9qmq486kra</code>
+  <p>A partir d'aquí veuràs les ofertes publicades a Traginer i podràs publicar-ne de pròpies.</p>
+
+  <h2>Condicions</h2>
+  <dl>
+    <dt>Comissió</dt>
+    <dd>0,6 % de l'operació, repartit a parts iguals: 0,3 % el comprador i 0,3 % el venedor. Una part va als
+      desenvolupadors de Mostro.</dd>
+    <dt>Monedes</dt>
+    <dd>EUR, USD, GBP, USDT i USDC.</dd>
+    <dt>Fiança</dt>
+    <dd>Qui agafa una oferta deixa una fiança de l'1 % (com a mínim 1.000 sats). Es retorna sempre, tret que
+      l'àrbitre decideixi en una disputa que algú ha fet trampa.</dd>
+    <dt>Idiomes</dt>
+    <dd>Català, castellà i anglès.</dd>
+  </dl>
+
+  <h2>Privacitat</h2>
+  <ul>
+    <li>No es demana cap dada personal ni cap verificació d'identitat.</li>
+    <li>El node funciona només per Tor.</li>
+    <li>Aquesta web no té galetes, ni estadístiques, ni res carregat d'altres servidors.</li>
+  </ul>
+
+  <h2>Disputes</h2>
+  <p>
+    Si una operació s'encalla, qualsevol de les dues parts pot obrir una disputa des de l'app. La resol l'operador
+    del node, en català, castellà o anglès.
+  </p>
+
+  <h2>Contacte</h2>
+  <div class="contacte">
+  <dl>
+    <dt>Telegram</dt>
+    <dd><a href="https://t.me/Traginer_LN">@Traginer_LN</a></dd>
+    <dt>Nostr</dt>
+    <dd><a href="nostr:npub1k25c9syj9g6ydrm4y7028adgj7fgu2sytavcc5lfc0gf0elsf8lqan5vws"><code>npub1k25c9syj9g6ydrm4y7028adgj7fgu2sytavcc5lfc0gf0elsf8lqan5vws</code></a></dd>
+  </dl>
+    <img class="qr" src="qr-nostr.svg" alt="QR del Nostr de l'operador">
+  </div>
+
+  <footer>Traginer</footer>
+</main>
+</body>
+</html>

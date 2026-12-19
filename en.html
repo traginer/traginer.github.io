@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mostro Traginer</title>
+  <meta name="description" content="Traginer is a Mostro node: peer-to-peer bitcoin trading, non-custodial and without KYC.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="traginer.png">
+  <link rel="stylesheet" href="estil.css">
+</head>
+<body>
+<header class="banner">
+  <nav><a href="index.html" lang="ca">Català</a> <a href="es.html" lang="es">Español</a></nav>
+  <div class="titol">
+    <img src="traginer.png" alt="">
+    <div>
+      <h1>Mostro Traginer</h1>
+      <p>The traginer carries your sats from seller to buyer.</p>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="botons">
+    <a class="principal" href="https://app.mostro.network/">Open the web app</a>
+    <a href="https://zapstore.dev/apps/foundation.mostro.app">Download the app</a>
+    <a href="https://t.me/Traginer_LN">Telegram</a>
+  </div>
+
+  <p>
+    Traginer is a <a href="https://mostro.network">Mostro</a> node. Mostro lets people buy and sell bitcoin with
+    each other over Lightning and Nostr. The node never holds your money: the seller's sats stay locked on the
+    Lightning network until the seller confirms the payment has arrived, and then they go to the buyer. No account
+    and no ID needed.
+  </p>
+  <p>
+    A <em>traginer</em> was the muleteer who carried goods from village to village in old Catalonia.
+  </p>
+
+  <h2>How to use it</h2>
+  <ol>
+    <li>Install the Mostro app from <a href="https://zapstore.dev/apps/foundation.mostro.app">Zapstore</a> or
+      from the <a href="https://github.com/MostroP2P/app/releases/latest">releases page</a> (Android, iOS, Windows
+      and Linux), or use the <a href="https://app.mostro.network/">web app</a>.</li>
+    <li>Go to <strong>Settings → Network → Mostro Node → Add your own node</strong> and paste this public
+      key:</li>
+  </ol>
+  <code class="clau">npub1qqqwkdvzzwywt5zfdk4f54ddrtxgd0vcsy692knuzxs9s4wy9qmq486kra</code>
+  <p>You will then see the offers published on Traginer and you can post your own.</p>
+
+  <h2>Terms</h2>
+  <dl>
+    <dt>Fee</dt>
+    <dd>0.6% of the trade, split evenly: 0.3% paid by the buyer and 0.3% by the seller. Part of it goes to the
+      Mostro developers.</dd>
+    <dt>Currencies</dt>
+    <dd>EUR, USD, GBP, USDT and USDC.</dd>
+    <dt>Bond</dt>
+    <dd>Whoever takes an offer leaves a 1% bond (at least 1,000 sats). It is always returned, unless the arbitrator
+      decides in a dispute that someone cheated.</dd>
+    <dt>Languages</dt>
+    <dd>Catalan, Spanish and English.</dd>
+  </dl>
+
+  <h2>Privacy</h2>
+  <ul>
+    <li>No personal data and no identity checks.</li>
+    <li>The node runs over Tor only.</li>
+    <li>This site has no cookies, no analytics and loads nothing from other servers.</li>
+  </ul>
+
+  <h2>Disputes</h2>
+  <p>
+    If a trade gets stuck, either side can open a dispute from the app. The node operator settles it, in Catalan,
+    Spanish or English.
+  </p>
+
+  <h2>Contact</h2>
+  <div class="contacte">
+  <dl>
+    <dt>Telegram</dt>
+    <dd><a href="https://t.me/Traginer_LN">@Traginer_LN</a></dd>
+    <dt>Nostr</dt>
+    <dd><a href="nostr:npub1k25c9syj9g6ydrm4y7028adgj7fgu2sytavcc5lfc0gf0elsf8lqan5vws"><code>npub1k25c9syj9g6ydrm4y7028adgj7fgu2sytavcc5lfc0gf0elsf8lqan5vws</code></a></dd>
+  </dl>
+    <img class="qr" src="qr-nostr.svg" alt="QR code of the operator's Nostr">
+  </div>
+
+  <footer>Traginer</footer>
+</main>
+</body>
+</html>
